@@ -1,2 +1,78 @@
-# CyberSecurity-Lab-Setup
-A customised Kali Linux cybersecurity lab focused on network security, system hardening and traffic analysis.
+# Cyber Security Lab Setup & Hardening
+
+## 1. Project Overview
+
+This project focuses on building and customising a cybersecurity lab using Kali Linux in Oracle VirtualBox.
+
+The main purpose is to understand Linux security, implement security hardening measures, validate system configurations, and perform practical network traffic analysis.
+
+## 2. Project Objectives
+
+- Build a customised cybersecurity lab.
+- Understand Linux system security.
+- Implement at least three security hardening measures.
+- Validate security configurations.
+- Configure a recovery method.
+- Perform practical network traffic analysis.
+
+## 3. Lab Environment
+
+| Component | Details |
+|---|---|
+| Host Operating System | Windows 10/11 |
+| Virtual Operating System | Kali Linux |
+| Virtualization Software | Oracle VirtualBox |
+| Specialisation | Network Security & SOC Fundamentals |
+| Project Type | Individual Project |
+
+## 4. Tools and Technologies
+
+- Kali Linux
+- Wireshark
+- Nmap
+- UFW Firewall
+- Git and GitHub
+- Linux Security Utilities
+
+## 5. Security Hardening Measures
+
+### 5.1 Firewall Configuration
+Configured UFW firewall with default incoming traffic denial and outgoing traffic allowance.
+
+### 5.2 System Updates
+Updated system packages to improve security and reduce known vulnerabilities.
+
+### 5.3 User Permission Hardening
+Restricted access to the user's home directory using Linux file permissions.
+
+## 6. Configuration Validations
+
+1. Firewall status verification using `sudo ufw status verbose`.
+2. Network listening port verification using `sudo ss -tuln`.
+3. User permission verification using `ls -ld ~`.
+
+## 7. Recovery Method
+
+Created a VirtualBox snapshot to preserve the configured lab environment and provide a recovery point.
+
+## 8. Practical Activity
+
+Performed network traffic monitoring and analysis using Wireshark.
+
+Activities included:
+- DNS traffic analysis
+- TCP packet inspection
+- Source and destination IP observation
+- Protocol identification
+
+## 9. Project Evidence
+
+Screenshots and supporting evidence are organised in the repository.
+
+## 10. Conclusion
+
+This project provides practical experience in Linux security hardening, network monitoring, configuration validation, and cybersecurity lab management.
+
+## 11. Disclaimer
+
+This project is intended for educational purposes and authorised security testing only.
