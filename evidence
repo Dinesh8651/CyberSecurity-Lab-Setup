@@ -1,0 +1,73 @@
+# Cybersecurity Lab - Validation Evidence
+
+## 1. Firewall Configuration Validation
+
+**Objective:** To verify that the firewall is properly configured.
+
+**Command Used:**
+```bash
+sudo ufw status verbose
+```
+
+**Expected Result:** Firewall should be active with the configured rules.
+
+**Observed Result:** [Write your actual terminal output here]
+
+**Status:** [Pass/Fail]
+
+---
+
+## 2. Network Configuration Validation
+
+**Objective:** To inspect network interfaces and active listening ports.
+
+**Commands Used:**
+```bash
+ip addr
+sudo ss -tuln
+```
+
+**Expected Result:** Network interfaces and listening ports should be displayed.
+
+**Observed Result:** [Write your actual terminal output here]
+
+**Status:** [Pass/Fail]
+
+---
+
+## 3. File Permissions Validation
+
+**Objective:** To check user home directory permissions.
+
+**Command Used:**
+```bash
+ls -ld ~
+```
+
+**Expected Result:** Directory permissions should be displayed.
+
+**Observed Result:** [Write your actual terminal output here]
+
+**Status:** [Pass/Fail]
+
+---
+
+## 4. Practical Activity Evidence
+
+**Tool Used:** Wireshark
+
+**Activity:** Basic network traffic analysis in the lab environment.
+
+**Display Filters Used:**
+- DNS: `dns`
+- TCP: `tcp`
+
+**Observation:** [Write what you actually observed]
+
+**Screenshot:** Refer to the screenshots folder.
+
+---
+
+## Conclusion
+
+The validation activities were performed to check the security configuration and network setup of the cybersecurity lab. Actual results and screenshots are included as supporting evidence.
