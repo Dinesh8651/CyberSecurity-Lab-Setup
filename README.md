@@ -98,3 +98,19 @@ Supporting files related to the project are available below:
 ### Note
 All uploaded files have been reviewed to avoid exposing passwords, private keys, API tokens, or other sensitive information.
 
+
+## Project Files
+
+- [Project Report](reports/)
+- [Screenshots](screenshots/)
+- [Validation Evidence](evidence/)
+- [Reference Materials](reference-materials/)
+- [Attachments](attachments/)
+
+## Project Status
+
+The cybersecurity lab setup, security hardening, configuration validation, recovery planning and practical network analysis activities are documented in this repository.
+
+## Final Submission
+
+This repository contains the project documentation, screenshots and supporting evidence for academic evaluation.
