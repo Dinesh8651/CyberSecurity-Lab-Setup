@@ -106,7 +106,7 @@ All uploaded files have been reviewed to avoid exposing passwords, private keys,
 - [Validation Evidence](evidence/)
 - [Reference Materials](reference-materials/)
 - [Attachments](attachments/)
-
+- [Configuration] (change-log.md/)
 ## Project Status
 
 The cybersecurity lab setup, security hardening, configuration validation, recovery planning and practical network analysis activities are documented in this repository.
