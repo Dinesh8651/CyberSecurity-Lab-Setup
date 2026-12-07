@@ -1,0 +1,7 @@
+TOOLS USED IN CYBERSECURITY LAB
+
+1. Wireshark - Network traffic analysis
+2. Nmap - Network discovery and security assessment
+3. UFW - Firewall management
+4. Git - Version control
+5. Curl - Network request testing
