@@ -1,0 +1,35 @@
+# CYBERSECURITY LAB - RECOVERY METHOD
+
+## 1. Recovery Method
+The recovery method selected for this cybersecurity lab is VirtualBox Snapshot.
+
+## 2. Purpose
+A VirtualBox snapshot helps restore the virtual machine to an earlier saved state if any configuration problem or unexpected issue occurs.
+
+## 3. Virtual Machine Details
+Host Operating System: Windows
+Guest Operating System: Kali Linux
+Virtualization Software: Oracle VirtualBox
+
+## 4. Snapshot Details
+Snapshot Name: CyberSecurity-Lab-Backup
+Snapshot Date: [Enter actual date]
+Snapshot Status: [Created / Not Created]
+
+## 5. Recovery Procedure
+1. Open Oracle VirtualBox.
+2. Select the Kali Linux virtual machine.
+3. Open the Snapshots section.
+4. Select the required saved snapshot.
+5. Choose Restore.
+6. Confirm the restoration process.
+7. Start the virtual machine and verify that it works correctly.
+
+## 6. Backup Safety
+Important configuration files should be backed up separately.
+Passwords, private keys and other sensitive information must not be included in backups uploaded to GitHub.
+
+## 7. Conclusion
+The recovery method provides a way to return the cybersecurity lab to a previously saved state if a configuration issue occurs.
+
+Note: Snapshot creation and restoration should only be marked as completed after actually performing the relevant steps.
