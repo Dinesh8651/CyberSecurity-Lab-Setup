@@ -1,0 +1,16 @@
+CYBERSECURITY LAB DETAILS
+
+Operating System: Kali Linux
+Virtualization Software: Oracle VirtualBox
+Host Operating System: Windows
+Project Focus: Network Security and SOC Fundamentals
+
+Hardware Configuration:
+CPU: [Your VM CPU allocation]
+RAM: [Your VM RAM allocation]
+Storage: [Your VM storage allocation]
+
+Network Mode: [Your actual network mode]
+
+Project Purpose:
+To build and customise a cybersecurity lab for learning system security, network monitoring and basic security validation.
