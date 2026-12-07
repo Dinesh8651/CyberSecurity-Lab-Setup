@@ -133,67 +133,56 @@ Evidence 01
 System information — whoami, hostnamectl, uname -a, ip add
 
 
-/home/arya99/Pictures/Screenshot_2026-12-05_23_18_20.png
+screenshots/ip addr.png
 
 
 Evidence 02
 
 Installed tool versions — Wireshark, Nmap, UFW
-
-/home/arya99/Pictures/Screenshot_2026-12-05_23_28_38.png
-
+screenshots/Wireshark-check-DNs.png
 Evidence 03
 
 Firewall hardening — UFW status verbose
+screenshots/install-ufw.png
 
-/home/arya99/Pictures/Screenshot_2026-12-05_23_33_32.png
 
 Evidence 04
 
-System updates — update/upgrade result
+Running services / listening sockets review
 
-/home/arya99/Pictures/Screenshot_2026-12-05_23_35_11.png
+screenshots/start-ufw.png
 
 Evidence 05
 
-Running services / listening sockets review
-
-/home/arya99/Pictures/Screenshot_2026-12-05_23_36_51.png
+Validation 1 — firewall status
+screenshots/start-ufw.png
 
 Evidence 06
 
-Validation 1 — firewall status
+Validation 3 — home directory permissions
+
+screenshots/permission-ufw.png
+
 
 Evidence 07
 
-Validation 2 — listening ports
-
-Evidence 08
-
-Validation 3 — home directory permissions
-
-/home/arya99/Pictures/Screenshot_2026-12-05_23_40_41.png
-
-
-Evidence 09
-
 VirtualBox recovery snapshot
 
-/home/arya99/Pictures/6102785925462037481.jpg
+screenshots/snapshot .jpg
 
-Evidence 10
+Evidence 8
 
 Wireshark capture interface
 
-/home/arya99/Pictures/Screenshot_2026-12-07_10_54_11.png
+screenshots/create-cyberlab file.png
 
-Evidence 11
+Evidence 9
 
 DNS/TCP packet analysis
 
-/home/arya99/Pictures/Screenshot_2026-12-07_10_50_37.png
+screenshots/Wireshark-check-DNs.png
 
-/home/arya99/Pictures/Screenshot_2026-12-07_10_51_10.png
+screenshots/Wireshark-check-TCP.png
 
 
 
